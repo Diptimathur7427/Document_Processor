@@ -1,6 +1,30 @@
 # 📄 Async Document Processing Workflow System
 
-A full-stack application where users upload documents, background workers process them asynchronously, and live progress is streamed to the frontend via Server-Sent Events.
+# 📄 Document Processor
+
+## 🚀 Features
+- Upload multiple documents
+- View uploaded documents
+- Retry failed processing
+- Delete documents
+
+## 🛠 Tech Stack
+- Frontend: Next.js
+- Backend: FastAPI
+
+## 📌 Description
+This project is a full-stack document processing system built using Next.js and FastAPI. 
+It allows users to upload, view, retry, and delete documents. 
+The frontend communicates with the backend through REST APIs.
+
+## ▶️ Run Locally
+
+### Backend
+uvicorn main:app --reload
+
+### Frontend
+npm install
+npm run dev
 
 ---
 
