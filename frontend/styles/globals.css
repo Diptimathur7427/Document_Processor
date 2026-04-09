@@ -1,0 +1,96 @@
+/* styles/globals.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6f8;
+  color: #1a1a2e;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ── Layout ────────────────────────────────────────────────────────────────── */
+.container   { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+.page-title  { font-size: 1.8rem; font-weight: 700; margin-bottom: 1.5rem; }
+
+/* ── Card ──────────────────────────────────────────────────────────────────── */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.08);
+  margin-bottom: 1rem;
+}
+
+/* ── Buttons ───────────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .5rem 1.2rem;
+  border: none; border-radius: 8px;
+  cursor: pointer; font-size: .9rem; font-weight: 600;
+  transition: opacity .15s;
+}
+.btn:hover  { opacity: .85; }
+.btn-primary   { background: #4f46e5; color: #fff; }
+.btn-success   { background: #16a34a; color: #fff; }
+.btn-danger    { background: #dc2626; color: #fff; }
+.btn-secondary { background: #e5e7eb; color: #374151; }
+.btn-sm { padding: .3rem .8rem; font-size: .8rem; }
+
+/* ── Status badges ─────────────────────────────────────────────────────────── */
+.badge {
+  display: inline-block;
+  padding: .2rem .7rem;
+  border-radius: 20px;
+  font-size: .78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.badge-queued     { background: #dbeafe; color: #1d4ed8; }
+.badge-processing { background: #fef3c7; color: #92400e; }
+.badge-completed  { background: #dcfce7; color: #15803d; }
+.badge-failed     { background: #fee2e2; color: #b91c1c; }
+
+/* ── Progress bar ──────────────────────────────────────────────────────────── */
+.progress-wrap  { background: #e5e7eb; border-radius: 99px; height: 10px; overflow: hidden; }
+.progress-bar   { height: 100%; background: #4f46e5; transition: width .4s ease; border-radius: 99px; }
+
+/* ── Form inputs ───────────────────────────────────────────────────────────── */
+input[type="text"], select, textarea {
+  width: 100%; padding: .5rem .8rem;
+  border: 1px solid #d1d5db; border-radius: 8px;
+  font-size: .9rem; outline: none;
+  transition: border-color .15s;
+}
+input[type="text"]:focus, select:focus, textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79,70,229,.12);
+}
+
+/* ── Upload zone ───────────────────────────────────────────────────────────── */
+.upload-zone {
+  border: 2px dashed #c7d2fe;
+  border-radius: 12px;
+  padding: 2.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background .15s;
+}
+.upload-zone:hover, .upload-zone.drag-over { background: #eef2ff; }
+
+/* ── Nav ───────────────────────────────────────────────────────────────────── */
+nav {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: .9rem 1.5rem;
+  display: flex; align-items: center; gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+nav .brand { font-size: 1.1rem; font-weight: 700; color: #4f46e5; }
+nav a:hover { color: #4f46e5; }
+
+/* ── Table ─────────────────────────────────────────────────────────────────── */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid #f3f4f6; font-size: .9rem; }
+th { font-weight: 600; color: #6b7280; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; }
+tr:hover td { background: #f9fafb; }
